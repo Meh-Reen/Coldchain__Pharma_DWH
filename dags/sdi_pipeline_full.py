@@ -1,11 +1,13 @@
-﻿"""
-sdi_pipeline_full - end-to-end Phase 1 pipeline.
+"""
+sdi_pipeline_full - end-to-end Phase 1 + BI refresh pipeline.
 
 generate_data (oversampling) -> ingest_files (file-watcher into Postgres staging)
                              -> stream_simulation (streaming ingestion, runs in parallel)
-ingest_files -> build_star_schema (DuckDB) -> run_query_layer -> load_monitoring (Grafana tables)
+ingest_files -> build_star_schema (DuckDB) -> publish_to_postgres (dwh schema for Power BI)
+             -> run_query_layer -> load_monitoring (Grafana tables)
 
-Trigger with config {"refresh": 2} (or 3) to generate and load a new time period.
+Trigger with config {"refresh": 4} (1-5) to generate and load a new time period.
+After the run finishes, press Refresh in Power BI to see the new data.
 """
 import os
 from datetime import datetime
@@ -29,7 +31,7 @@ with DAG(
     start_date=datetime(2026, 1, 1),
     schedule=None,
     catchup=False,
-    params={"refresh": Param(2, type="integer", minimum=1, maximum=3)},
+    params={"refresh": Param(4, type="integer", minimum=1, maximum=5)},
     tags=["sdi", "phase1"],
 ) as dag:
     generate_data = BashOperator(
@@ -44,6 +46,9 @@ with DAG(
     build_star_schema = BashOperator(
         task_id="build_star_schema",
         bash_command=cmd("build_dwh.py"))
+    publish_to_postgres = BashOperator(
+        task_id="publish_to_postgres",
+        bash_command=cmd("publish_to_postgres.py"))
     run_query_layer = BashOperator(
         task_id="run_query_layer",
         bash_command=cmd("query_layer.py"))
@@ -52,4 +57,4 @@ with DAG(
         bash_command=cmd("load_monitoring.py"))
 
     generate_data >> [ingest_files, stream_simulation]
-    ingest_files >> build_star_schema >> run_query_layer >> load_monitoring
+    ingest_files >> build_star_schema >> publish_to_postgres >> run_query_layer >> load_monitoring

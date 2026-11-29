@@ -1,4 +1,4 @@
-﻿"""
+"""
 generator.py - Data oversampling layer for the SDI data warehouse (Phase 1).
 
 Creates NEW batch records for the sales (05) and hospital demand (06) source files
@@ -8,6 +8,9 @@ modified or removed, so the warehouse keeps its history and the new rows are app
 Usage (from the project folder):
     python scripts/generator.py 1      # refresh 1: Jan-Mar 2026
     python scripts/generator.py 2      # refresh 2: Apr-Jun 2026
+    python scripts/generator.py 3      # refresh 3: Jul-Sep 2026
+    python scripts/generator.py 4      # refresh 4: Oct-Dec 2026
+    python scripts/generator.py 5      # refresh 5: Jan-Mar 2027
 
 Method: bootstrap sampling of real rows, new primary keys, dates moved into the new
 period, quantities scaled by a random factor (+-20% sales, +-10% hospital demand) with
@@ -28,7 +31,8 @@ LOG = Path("data/export/generation_log.csv")
 SALES_FILE = SRC / "05_pharmacy_sales_data.csv"
 DEMAND_FILE = SRC / "06_hospital_demand_data.csv"
 
-PERIODS = {1: ("2026-01-01", "2026-03-31"), 2: ("2026-04-01", "2026-06-30"), 3: ("2026-07-01", "2026-09-30")}
+PERIODS = {1: ("2026-01-01", "2026-03-31"), 2: ("2026-04-01", "2026-06-30"), 3: ("2026-07-01", "2026-09-30"),
+           4: ("2026-10-01", "2026-12-31"), 5: ("2027-01-01", "2027-03-31")}
 BASE_MONTHS = 36  # original files cover 2023-2025
 
 
@@ -111,7 +115,11 @@ def gen_demand(refresh, rng):
                   "ClosingStockPacks", "UnfulfilledDemandPacks"]
     parts = []
     for p in pd.period_range(*PERIODS[refresh], freq="M"):
-        base = df[period == (p - 12)].copy()  # same month one year earlier keeps seasonality
+        base = pd.DataFrame()
+        for back in (12, 24, 36):  # same month one/two/three years earlier keeps seasonality
+            base = df[period == (p - back)].copy()  # the source files only cover 2023-2025
+            if not base.empty:
+                break
         if base.empty:
             continue
         base["DemandMonth"] = p.start_time.strftime(fmt)
@@ -136,7 +144,7 @@ def gen_demand(refresh, rng):
 
 def main():
     if len(sys.argv) != 2 or not sys.argv[1].isdigit() or int(sys.argv[1]) not in PERIODS:
-        sys.exit("Usage: python scripts/generator.py <1|2>")
+        sys.exit("Usage: python scripts/generator.py <1|2|3|4|5>")
     refresh = int(sys.argv[1])
     rng = np.random.default_rng(refresh * 1000 + 7)
     OUT.mkdir(parents=True, exist_ok=True)

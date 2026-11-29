@@ -1,16 +1,16 @@
 genericname,therapeuticclass,sold_packs,requested_packs,received_packs,hospital_fill_rate_pct
-Mesalazine,Intestinal anti-inflammatory,18759.0,117115.0,108197.0,92.39
-Amoxicillin,Penicillin antibiotic,17984.0,83235.0,77230.0,92.79
-Salbutamol,Short-acting beta-2 agonist,17623.0,99489.0,92485.0,92.96
-Empagliflozin,SGLT2 inhibitor,17532.0,107199.0,98949.0,92.3
-Duloxetine,SNRI antidepressant,17202.0,80866.0,75005.0,92.75
-Azithromycin,Macrolide antibiotic,17166.0,91602.0,84893.0,92.68
-Lactulose,Osmotic laxative,16497.0,109545.0,102120.0,93.22
-Omeprazole,Proton-pump inhibitor,16478.0,70235.0,64923.0,92.44
-Esomeprazole,Proton-pump inhibitor,15953.0,77311.0,71770.0,92.83
-Levofloxacin,Fluoroquinolone antibiotic,15685.0,129953.0,119809.0,92.19
-Bisoprolol,Beta blocker,15570.0,152314.0,141540.0,92.93
-Celecoxib,Selective COX-2 inhibitor,15439.0,165452.0,152797.0,92.35
-Gliclazide MR,Sulfonylurea,15142.0,92133.0,85355.0,92.64
-Metformin,Biguanide,14826.0,83515.0,77747.0,93.09
-Fluoxetine,SSRI antidepressant,13666.0,68960.0,63913.0,92.68
+Mesalazine,Intestinal anti-inflammatory,22839.0,141588.0,130881.0,92.44
+Amoxicillin,Penicillin antibiotic,21808.0,102533.0,95244.0,92.89
+Salbutamol,Short-acting beta-2 agonist,21360.0,122355.0,113975.0,93.15
+Empagliflozin,SGLT2 inhibitor,21276.0,131136.0,120989.0,92.26
+Duloxetine,SNRI antidepressant,20962.0,98645.0,91540.0,92.8
+Azithromycin,Macrolide antibiotic,20814.0,112807.0,104472.0,92.61
+Lactulose,Osmotic laxative,20104.0,132962.0,123869.0,93.16
+Omeprazole,Proton-pump inhibitor,19967.0,85249.0,78787.0,92.42
+Esomeprazole,Proton-pump inhibitor,19474.0,93429.0,86826.0,92.93
+Levofloxacin,Fluoroquinolone antibiotic,19140.0,159858.0,147262.0,92.12
+Bisoprolol,Beta blocker,18844.0,187481.0,174394.0,93.02
+Celecoxib,Selective COX-2 inhibitor,18694.0,202002.0,186966.0,92.56
+Gliclazide MR,Sulfonylurea,18458.0,113251.0,104793.0,92.53
+Metformin,Biguanide,18032.0,102376.0,95116.0,92.91
+Fluoxetine,SSRI antidepressant,16576.0,84341.0,77913.0,92.38

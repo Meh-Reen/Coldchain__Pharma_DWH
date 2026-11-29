@@ -42,3 +42,9 @@ https://drive.google.com/file/d/1Q38kpiDYqMACs55ssaEwmwAFxXikdaOT/view?usp=shari
 - Mehreen Faisal (36221)
 - Areesha Zubair (36231)
 
+## Phase 1 BI
+- Power BI dashboard (4 pages): bi/Phase1.Dashboard.pbix
+- Report: docs/Phase.1.BI.Report.pdf
+- Excel: docs/SDI.Excel.BI.xlsx
+- Demo video (BI, with two live refreshes): https://drive.google.com/file/d/1J6iDlI_Ag48E0e0qDpDweVbM4LpNUhh9/view?usp=sharing
+- Refresh: Airflow DAG `sdi_pipeline_full` (refresh 1-5) -> publish_to_postgres -> Power BI Home > Refresh

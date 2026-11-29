@@ -1,7 +1,7 @@
 segment,rnk,genericname,therapeuticclass,units,revenue_usd
-Fast-moving,1,Insulin Glargine,Long-acting insulin,5813.0,288157.98
-Fast-moving,2,Semaglutide,GLP-1 receptor agonist,4765.0,572350.87
-Fast-moving,3,Insulin Aspart,Rapid-acting insulin,4691.0,226644.06
-Slow-moving,1,Insulin Aspart,Rapid-acting insulin,4691.0,226644.06
-Slow-moving,2,Semaglutide,GLP-1 receptor agonist,4765.0,572350.87
-Slow-moving,3,Insulin Glargine,Long-acting insulin,5813.0,288157.98
+Fast-moving,1,Insulin Glargine,Long-acting insulin,7096.0,351833.32
+Fast-moving,2,Semaglutide,GLP-1 receptor agonist,5772.0,693393.83
+Fast-moving,3,Insulin Aspart,Rapid-acting insulin,5708.0,275849.58
+Slow-moving,1,Insulin Aspart,Rapid-acting insulin,5708.0,275849.58
+Slow-moving,2,Semaglutide,GLP-1 receptor agonist,5772.0,693393.83
+Slow-moving,3,Insulin Glargine,Long-acting insulin,7096.0,351833.32

@@ -4,3 +4,5 @@
 *.duckdb.wal
 .env
 data/source/
+pharma_staging_backup.sql
+data/processed/
