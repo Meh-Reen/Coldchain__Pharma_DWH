@@ -3,7 +3,8 @@ ingest.py - loads source CSVs into Postgres staging (schema: stg)
 with validation + batch logging.
 
 Usage (from the pharma-dwh folder):
-    python scripts/ingest.py all                         # loads the 3 SDI files from data/source
+    python scripts/ingest.py all                         # loads all configured files from data/source
+    python scripts/ingest.py data/source/04_warehouse_data.csv   # Phase 2 files: 02, 03, 04
     python scripts/ingest.py data/source/05_pharmacy_sales_data.csv
 
 Set your Postgres password first (PowerShell):
@@ -73,6 +74,49 @@ CONFIGS = {
                  "DispensedQuantityPacks", "ConsumedQuantityPacks", "WastageQuantityPacks",
                  "ClosingStockPacks", "UnfulfilledDemandPacks", "StockoutDays",
                  "ServiceLevelPct", "AverageLeadTimeDays", "DemandTrendIndex"],
+    ),
+    "02_manufacturing_data": dict(
+        table="manufacturing_batch", key="ProductionBatchID",
+        required=["ManufacturingOrderID", "ProductionBatchID", "MedicineID", "OrderDate"],
+        positive=["PlannedQuantityPacks"],
+        dates={"OrderDate": "%Y-%m-%d", "PlannedStartDate": "%Y-%m-%d",
+               "PlannedCompletionDate": "%Y-%m-%d", "ActualStartDate": "%Y-%m-%d",
+               "ActualCompletionDate": "%Y-%m-%d", "QualitySampleDate": "%Y-%m-%d",
+               "BatchReleaseDate": "%Y-%m-%d", "ExpiryDate": "%Y-%m-%d"},
+        timestamps=["RecordCreatedTimestampUTC"], drop=[],
+        numeric=["PlannedQuantityPacks", "ActualQuantityPacks", "RejectedQuantityPacks",
+                 "ReleasedQuantityPacks", "YieldPct", "StandardBatchSizePacks",
+                 "ManufacturingLeadTimeDays", "SetupHours", "RunHours", "DowntimeHours",
+                 "DelayDays", "LaborCostUSD", "MaterialCostUSD", "OverheadCostUSD",
+                 "TotalManufacturingCostUSD", "CostPerReleasedPackUSD"],
+    ),
+    "03_manufacturer_delivery_data": dict(
+        table="manufacturer_delivery", key="ShipmentLineKey",
+        derive={"shipmentlinekey": ["shipmentid", "shipmentlinenumber"]},   # ShipmentID repeats
+        required=["ShipmentID", "ShipmentLineNumber", "ProductionBatchID", "MedicineID",
+                  "DestinationWarehouseID", "DispatchDate"],
+        positive=["ShippedQuantityPacks"],
+        dates={"DispatchDate": "%Y-%m-%d", "PromisedDeliveryDate": "%Y-%m-%d",
+               "ActualDeliveryDate": "%Y-%m-%d"},
+        timestamps=[], drop=[],
+        numeric=["ShippedQuantityPacks", "ReceivedQuantityPacks", "DamagedQuantityPacks",
+                 "ShortQuantityPacks", "DistanceMiles", "TransitHours", "FreightCostUSD",
+                 "FreightCostPerPackUSD"],
+    ),
+    "04_warehouse_data": dict(
+        table="warehouse_snapshot", key="InventorySnapshotID",
+        required=["InventorySnapshotID", "SnapshotDate", "WarehouseLotID", "MedicineID",
+                  "WarehouseID"],
+        positive=[],
+        dates={"SnapshotDate": "%Y-%m-%d", "BatchExpiryDate": "%Y-%m-%d"},
+        timestamps=[], drop=[],
+        numeric=["DaysToExpiry", "OpeningQuantityPacks", "ReceivedQuantityPacks",
+                 "PutawayQuantityPacks", "QuarantineQuantityPacks", "AvailableQuantityPacks",
+                 "ReservedQuantityPacks", "PickedQuantityPacks", "ShippedQuantityPacks",
+                 "TransferInQuantityPacks", "TransferOutQuantityPacks", "DamagedQuantityPacks",
+                 "ExpiredQuantityPacks", "AdjustmentQuantityPacks", "ClosingQuantityPacks",
+                 "CycleCountVariancePacks", "DockToStockHours", "OrderPickingAccuracyPct",
+                 "AllocatedBinCapacityPacks", "WarehouseTotalCapacityPacks"],
     ),
 }
 
@@ -168,6 +212,8 @@ def load_file(path, engine, exact=False):
             rows_read += len(chunk)
             chunk = transform(chunk, cfg)
             chunk.columns = [c.lower() for c in chunk.columns]
+            for new_col, parts in cfg.get("derive", {}).items():   # composite keys
+                chunk[new_col] = chunk[parts[0]].astype(str) + "-" + chunk[parts[1]].astype(str)
             # validation uses original-case names, so validate on a renamed cfg view
             lower_cfg = dict(cfg,
                              required=[c.lower() for c in cfg["required"]],
