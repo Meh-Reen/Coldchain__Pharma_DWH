@@ -1,0 +1,352 @@
+monthkey,warehousename,bandname,packs,valueatriskusd
+202301,Midwest Distribution Center,Over 180 days,21330,62664.50
+202301,New England Cold Chain Hub,Over 180 days,10571,20084.90
+202301,Northeast Distribution Center,Over 180 days,18808,49884.40
+202301,Southeast Distribution Center,Over 180 days,10653,12783.60
+202301,Southern Distribution Center,Over 180 days,21125,64627.50
+202302,Midwest Distribution Center,Over 180 days,67791,187716.70
+202302,New England Cold Chain Hub,Over 180 days,61464,487629.45
+202302,Northeast Distribution Center,Over 180 days,55751,143239.80
+202302,Southeast Distribution Center,Over 180 days,62765,141496.65
+202302,Southern Distribution Center,Over 180 days,59654,113875.05
+202302,Western Distribution Center,Over 180 days,42654,98345.35
+202303,Midwest Distribution Center,Over 180 days,63618,101830.30
+202303,New England Cold Chain Hub,Over 180 days,68932,325864.10
+202303,Northeast Distribution Center,Over 180 days,44271,102321.70
+202303,Southeast Distribution Center,Over 180 days,90057,180786.95
+202303,Southern Distribution Center,Over 180 days,49167,88121.00
+202303,Western Distribution Center,Over 180 days,76661,100880.65
+202304,Midwest Distribution Center,Over 180 days,87833,209873.85
+202304,New England Cold Chain Hub,Over 180 days,69326,481727.65
+202304,Northeast Distribution Center,Over 180 days,60363,127093.95
+202304,Southeast Distribution Center,Over 180 days,70772,103261.70
+202304,Southern Distribution Center,Over 180 days,34038,53746.15
+202304,Western Distribution Center,Over 180 days,121835,298631.65
+202305,Midwest Distribution Center,Over 180 days,101826,224437.30
+202305,New England Cold Chain Hub,Over 180 days,103583,521394.40
+202305,Northeast Distribution Center,Over 180 days,66787,159083.55
+202305,Southeast Distribution Center,Over 180 days,46469,86912.05
+202305,Southern Distribution Center,Over 180 days,42664,54553.10
+202305,Western Distribution Center,Over 180 days,105554,232145.95
+202306,Midwest Distribution Center,Over 180 days,51742,115421.45
+202306,New England Cold Chain Hub,Over 180 days,73995,356075.35
+202306,Northeast Distribution Center,Over 180 days,37483,77423.10
+202306,Southeast Distribution Center,Over 180 days,22836,32141.90
+202306,Southern Distribution Center,Over 180 days,24493,33136.35
+202306,Western Distribution Center,Over 180 days,45791,77707.50
+202307,Midwest Distribution Center,Over 180 days,59331,98493.00
+202307,New England Cold Chain Hub,Over 180 days,90658,312312.40
+202307,Northeast Distribution Center,Over 180 days,64192,255024.00
+202307,Southeast Distribution Center,Over 180 days,59401,61839.80
+202307,Southern Distribution Center,Over 180 days,50414,68066.65
+202307,Western Distribution Center,Over 180 days,50869,80578.35
+202308,Midwest Distribution Center,Over 180 days,79378,103211.50
+202308,New England Cold Chain Hub,Over 180 days,107375,318887.25
+202308,Northeast Distribution Center,Over 180 days,78588,230903.75
+202308,Southeast Distribution Center,Over 180 days,61464,124389.55
+202308,Southern Distribution Center,Over 180 days,100839,139805.80
+202308,Western Distribution Center,Over 180 days,80989,86665.90
+202309,Midwest Distribution Center,Over 180 days,70392,105999.85
+202309,New England Cold Chain Hub,Over 180 days,72375,225134.40
+202309,Northeast Distribution Center,Over 180 days,55199,147037.30
+202309,Southeast Distribution Center,Over 180 days,44101,78852.10
+202309,Southern Distribution Center,Over 180 days,72604,105553.90
+202309,Western Distribution Center,Over 180 days,66511,87304.90
+202310,Midwest Distribution Center,Over 180 days,78608,112948.00
+202310,New England Cold Chain Hub,Over 180 days,64475,275721.85
+202310,Northeast Distribution Center,Over 180 days,67014,118120.95
+202310,Southeast Distribution Center,Over 180 days,32464,34127.90
+202310,Southern Distribution Center,Over 180 days,94451,169900.50
+202310,Western Distribution Center,Over 180 days,52188,103903.10
+202311,Midwest Distribution Center,Over 180 days,104554,272970.70
+202311,New England Cold Chain Hub,Over 180 days,102886,286366.15
+202311,Northeast Distribution Center,Over 180 days,97199,205074.35
+202311,Southeast Distribution Center,Over 180 days,82067,125007.90
+202311,Southern Distribution Center,Over 180 days,97637,195170.85
+202311,Western Distribution Center,Over 180 days,94907,98461.00
+202312,Midwest Distribution Center,Over 180 days,94736,202241.05
+202312,New England Cold Chain Hub,Over 180 days,117610,462472.05
+202312,Northeast Distribution Center,Over 180 days,72847,151204.90
+202312,Southeast Distribution Center,Over 180 days,68633,140408.15
+202312,Southern Distribution Center,Over 180 days,75257,154612.95
+202312,Western Distribution Center,Over 180 days,100268,141391.85
+202401,Midwest Distribution Center,Over 180 days,102617,220007.00
+202401,New England Cold Chain Hub,Over 180 days,114307,453550.15
+202401,Northeast Distribution Center,Over 180 days,84164,198136.75
+202401,Southeast Distribution Center,Over 180 days,68229,94243.30
+202401,Southern Distribution Center,Over 180 days,93320,262086.20
+202401,Western Distribution Center,Over 180 days,75716,137184.90
+202402,Midwest Distribution Center,Over 180 days,87352,172102.05
+202402,New England Cold Chain Hub,Over 180 days,91753,366287.10
+202402,Northeast Distribution Center,Over 180 days,101040,253088.35
+202402,Southeast Distribution Center,Over 180 days,60286,80923.70
+202402,Southern Distribution Center,Over 180 days,110451,261266.80
+202402,Western Distribution Center,Over 180 days,87053,128418.15
+202403,Midwest Distribution Center,Over 180 days,110365,305454.75
+202403,New England Cold Chain Hub,Over 180 days,111570,429591.20
+202403,Northeast Distribution Center,Over 180 days,134854,235403.70
+202403,Southeast Distribution Center,Over 180 days,54972,65878.70
+202403,Southern Distribution Center,Over 180 days,145509,408497.80
+202403,Western Distribution Center,Over 180 days,122805,225523.65
+202404,Midwest Distribution Center,Over 180 days,115871,345548.50
+202404,New England Cold Chain Hub,Over 180 days,113212,583129.55
+202404,Northeast Distribution Center,Over 180 days,137213,208888.30
+202404,Southeast Distribution Center,Over 180 days,36076,39450.45
+202404,Southern Distribution Center,Over 180 days,103166,290371.60
+202404,Western Distribution Center,Over 180 days,104588,285706.60
+202405,Midwest Distribution Center,Over 180 days,97416,337159.95
+202405,New England Cold Chain Hub,Over 180 days,135127,697090.95
+202405,Northeast Distribution Center,Over 180 days,103095,244121.20
+202405,Southeast Distribution Center,Over 180 days,59495,168377.40
+202405,Southern Distribution Center,Over 180 days,135245,291184.75
+202405,Western Distribution Center,Over 180 days,68969,211408.30
+202406,Midwest Distribution Center,Over 180 days,85164,265534.90
+202406,New England Cold Chain Hub,Over 180 days,118780,611219.60
+202406,Northeast Distribution Center,Over 180 days,86835,190055.15
+202406,Southeast Distribution Center,Over 180 days,58421,135507.10
+202406,Southern Distribution Center,Over 180 days,121038,280481.50
+202406,Western Distribution Center,Over 180 days,62034,241751.10
+202407,Midwest Distribution Center,Over 180 days,78836,217155.30
+202407,New England Cold Chain Hub,Over 180 days,151280,515018.40
+202407,Northeast Distribution Center,91-180 days,2679,11787.60
+202407,Northeast Distribution Center,Over 180 days,85326,230061.90
+202407,Southeast Distribution Center,Over 180 days,61587,180690.30
+202407,Southern Distribution Center,Over 180 days,107378,248475.15
+202407,Western Distribution Center,Over 180 days,85480,191214.85
+202408,Midwest Distribution Center,91-180 days,3078,3693.60
+202408,Midwest Distribution Center,Over 180 days,71033,175208.00
+202408,New England Cold Chain Hub,91-180 days,3423,53056.50
+202408,New England Cold Chain Hub,Over 180 days,178284,532411.00
+202408,Northeast Distribution Center,91-180 days,2270,9988.00
+202408,Northeast Distribution Center,Over 180 days,104726,232469.40
+202408,Southeast Distribution Center,91-180 days,4033,6049.50
+202408,Southeast Distribution Center,Over 180 days,92831,248635.15
+202408,Southern Distribution Center,91-180 days,3888,5832.00
+202408,Southern Distribution Center,Over 180 days,108694,235065.65
+202408,Western Distribution Center,Over 180 days,87550,173127.80
+202409,Midwest Distribution Center,91-180 days,2717,3260.40
+202409,Midwest Distribution Center,Over 180 days,69360,206284.20
+202409,New England Cold Chain Hub,91-180 days,5404,50385.80
+202409,New England Cold Chain Hub,Over 180 days,140461,446532.75
+202409,Northeast Distribution Center,91-180 days,1861,8188.40
+202409,Northeast Distribution Center,Over 180 days,119897,305975.60
+202409,Southeast Distribution Center,91-180 days,3659,5488.50
+202409,Southeast Distribution Center,Over 180 days,102182,181492.60
+202409,Southern Distribution Center,91-180 days,5303,7455.75
+202409,Southern Distribution Center,Over 180 days,116332,263602.25
+202409,Western Distribution Center,91-180 days,4634,5115.55
+202409,Western Distribution Center,Over 180 days,116477,204820.35
+202410,Midwest Distribution Center,91-180 days,4348,11707.20
+202410,Midwest Distribution Center,Over 180 days,83124,213767.90
+202410,New England Cold Chain Hub,61-90 days,2667,41338.50
+202410,New England Cold Chain Hub,91-180 days,1881,2257.20
+202410,New England Cold Chain Hub,Over 180 days,109077,367950.55
+202410,Northeast Distribution Center,61-90 days,1452,6388.80
+202410,Northeast Distribution Center,91-180 days,1314,1708.20
+202410,Northeast Distribution Center,Over 180 days,78050,202114.35
+202410,Southeast Distribution Center,91-180 days,3276,4914.00
+202410,Southeast Distribution Center,Over 180 days,49606,82244.00
+202410,Southern Distribution Center,91-180 days,4461,6288.00
+202410,Southern Distribution Center,Over 180 days,122991,259268.20
+202410,Western Distribution Center,91-180 days,4011,4541.50
+202410,Western Distribution Center,Over 180 days,85496,199757.15
+202411,Midwest Distribution Center,61-90 days,1911,2293.20
+202411,Midwest Distribution Center,91-180 days,1588,6987.20
+202411,Midwest Distribution Center,Over 180 days,103188,295183.25
+202411,New England Cold Chain Hub,31-60 days,2053,31821.50
+202411,New England Cold Chain Hub,91-180 days,3197,3659.30
+202411,New England Cold Chain Hub,Over 180 days,127519,448568.25
+202411,Northeast Distribution Center,31-60 days,977,4298.80
+202411,Northeast Distribution Center,91-180 days,968,1258.40
+202411,Northeast Distribution Center,Over 180 days,76714,167179.65
+202411,Southeast Distribution Center,61-90 days,2792,4188.00
+202411,Southeast Distribution Center,Over 180 days,68342,80457.15
+202411,Southern Distribution Center,61-90 days,2357,3535.50
+202411,Southern Distribution Center,91-180 days,1180,1475.00
+202411,Southern Distribution Center,Over 180 days,111029,224226.70
+202411,Western Distribution Center,91-180 days,3371,3949.65
+202411,Western Distribution Center,Over 180 days,68330,158260.85
+202412,Midwest Distribution Center,31-60 days,1441,1729.20
+202412,Midwest Distribution Center,91-180 days,1115,4906.00
+202412,Midwest Distribution Center,Over 180 days,105140,274966.05
+202412,New England Cold Chain Hub,1-30 days,1549,24009.50
+202412,New England Cold Chain Hub,61-90 days,969,1162.80
+202412,New England Cold Chain Hub,91-180 days,1072,1179.20
+202412,New England Cold Chain Hub,Over 180 days,128741,463972.20
+202412,Northeast Distribution Center,1-30 days,497,2186.80
+202412,Northeast Distribution Center,91-180 days,630,819.00
+202412,Northeast Distribution Center,Over 180 days,122308,281922.20
+202412,Southeast Distribution Center,31-60 days,2343,3514.50
+202412,Southeast Distribution Center,Over 180 days,103304,186579.20
+202412,Southern Distribution Center,31-60 days,1829,2743.50
+202412,Southern Distribution Center,61-90 days,718,897.50
+202412,Southern Distribution Center,Over 180 days,117096,214573.30
+202412,Western Distribution Center,61-90 days,2776,3331.20
+202412,Western Distribution Center,Over 180 days,105314,181380.20
+202501,Midwest Distribution Center,1-30 days,1024,1228.80
+202501,Midwest Distribution Center,61-90 days,671,2952.40
+202501,Midwest Distribution Center,Over 180 days,72817,144944.60
+202501,New England Cold Chain Hub,31-60 days,488,585.60
+202501,New England Cold Chain Hub,91-180 days,432,475.20
+202501,New England Cold Chain Hub,Over 180 days,111608,354032.05
+202501,Northeast Distribution Center,61-90 days,268,348.40
+202501,Northeast Distribution Center,91-180 days,770,423.50
+202501,Northeast Distribution Center,Over 180 days,154625,377482.60
+202501,Southeast Distribution Center,1-30 days,1858,2787.00
+202501,Southeast Distribution Center,Over 180 days,78512,170642.80
+202501,Southern Distribution Center,1-30 days,1158,1737.00
+202501,Southern Distribution Center,31-60 days,271,338.75
+202501,Southern Distribution Center,Over 180 days,126958,259467.35
+202501,Western Distribution Center,31-60 days,2330,2796.00
+202501,Western Distribution Center,Over 180 days,103827,200267.10
+202502,Midwest Distribution Center,31-60 days,317,1394.80
+202502,Midwest Distribution Center,Over 180 days,112521,206851.45
+202502,New England Cold Chain Hub,Over 180 days,156910,449122.80
+202502,Northeast Distribution Center,91-180 days,398,218.90
+202502,Northeast Distribution Center,Over 180 days,149334,277618.85
+202502,Southeast Distribution Center,Over 180 days,75827,120001.35
+202502,Southern Distribution Center,Over 180 days,127876,231859.40
+202502,Western Distribution Center,1-30 days,1946,2335.20
+202502,Western Distribution Center,Over 180 days,95829,211669.35
+202503,Midwest Distribution Center,Over 180 days,111178,284047.00
+202503,New England Cold Chain Hub,Over 180 days,157592,441358.45
+202503,Northeast Distribution Center,91-180 days,711,621.35
+202503,Northeast Distribution Center,Over 180 days,109742,200040.40
+202503,Southeast Distribution Center,Over 180 days,101905,209300.60
+202503,Southern Distribution Center,91-180 days,1868,3549.20
+202503,Southern Distribution Center,Over 180 days,149950,369470.30
+202503,Western Distribution Center,Over 180 days,80831,175015.70
+202504,Midwest Distribution Center,91-180 days,1843,9583.60
+202504,Midwest Distribution Center,Over 180 days,86979,238944.10
+202504,New England Cold Chain Hub,91-180 days,3210,5778.00
+202504,New England Cold Chain Hub,Over 180 days,98728,527209.85
+202504,Northeast Distribution Center,91-180 days,230,207.00
+202504,Northeast Distribution Center,Over 180 days,110174,233616.00
+202504,Southeast Distribution Center,Over 180 days,93427,180166.60
+202504,Southern Distribution Center,91-180 days,4341,7955.50
+202504,Southern Distribution Center,Over 180 days,129159,306639.55
+202504,Western Distribution Center,Over 180 days,103081,274911.55
+202505,Midwest Distribution Center,91-180 days,3005,11985.20
+202505,Midwest Distribution Center,Over 180 days,97279,174754.45
+202505,New England Cold Chain Hub,91-180 days,5367,46183.00
+202505,New England Cold Chain Hub,Over 180 days,91775,487698.15
+202505,Northeast Distribution Center,Over 180 days,91814,170047.30
+202505,Southeast Distribution Center,Over 180 days,49700,95154.20
+202505,Southern Distribution Center,91-180 days,8659,27913.60
+202505,Southern Distribution Center,Over 180 days,110985,320133.30
+202505,Western Distribution Center,Over 180 days,107354,229305.50
+202506,Midwest Distribution Center,91-180 days,2389,9638.80
+202506,Midwest Distribution Center,Over 180 days,54642,96862.20
+202506,New England Cold Chain Hub,91-180 days,8225,47004.90
+202506,New England Cold Chain Hub,Over 180 days,77716,539548.00
+202506,Northeast Distribution Center,Over 180 days,56813,114854.65
+202506,Southeast Distribution Center,91-180 days,2963,4444.50
+202506,Southeast Distribution Center,Over 180 days,47846,123446.85
+202506,Southern Distribution Center,61-90 days,636,1208.40
+202506,Southern Distribution Center,91-180 days,6588,22780.00
+202506,Southern Distribution Center,Over 180 days,103652,350286.30
+202506,Western Distribution Center,Over 180 days,76782,174558.55
+202507,Midwest Distribution Center,61-90 days,950,4940.00
+202507,Midwest Distribution Center,91-180 days,3398,6161.70
+202507,Midwest Distribution Center,Over 180 days,60790,90474.50
+202507,New England Cold Chain Hub,61-90 days,1906,3430.80
+202507,New England Cold Chain Hub,91-180 days,7373,45505.80
+202507,New England Cold Chain Hub,Over 180 days,98263,426663.05
+202507,Northeast Distribution Center,91-180 days,2646,20638.80
+202507,Northeast Distribution Center,Over 180 days,45416,73416.95
+202507,Southeast Distribution Center,91-180 days,2656,3984.00
+202507,Southeast Distribution Center,Over 180 days,67159,192816.85
+202507,Southern Distribution Center,31-60 days,197,374.30
+202507,Southern Distribution Center,61-90 days,1628,2930.40
+202507,Southern Distribution Center,91-180 days,6958,40038.20
+202507,Southern Distribution Center,Over 180 days,151340,408372.40
+202507,Western Distribution Center,91-180 days,3155,24609.00
+202507,Western Distribution Center,Over 180 days,92102,210407.75
+202508,Midwest Distribution Center,31-60 days,650,3380.00
+202508,Midwest Distribution Center,61-90 days,436,1220.80
+202508,Midwest Distribution Center,91-180 days,2083,3124.50
+202508,Midwest Distribution Center,Over 180 days,68367,104483.10
+202508,New England Cold Chain Hub,31-60 days,1497,2694.60
+202508,New England Cold Chain Hub,61-90 days,1730,27680.00
+202508,New England Cold Chain Hub,91-180 days,4661,10706.40
+202508,New England Cold Chain Hub,Over 180 days,108248,352140.50
+202508,Northeast Distribution Center,91-180 days,2267,17682.60
+202508,Northeast Distribution Center,Over 180 days,69904,99812.00
+202508,Southeast Distribution Center,91-180 days,2352,3528.00
+202508,Southeast Distribution Center,Over 180 days,66386,181043.80
+202508,Southern Distribution Center,31-60 days,1015,1827.00
+202508,Southern Distribution Center,61-90 days,3271,13883.60
+202508,Southern Distribution Center,91-180 days,7122,28984.60
+202508,Southern Distribution Center,Over 180 days,158495,374017.50
+202508,Western Distribution Center,91-180 days,2693,21005.40
+202508,Western Distribution Center,Over 180 days,99750,191495.95
+202509,Midwest Distribution Center,1-30 days,389,2022.80
+202509,Midwest Distribution Center,31-60 days,90,252.00
+202509,Midwest Distribution Center,91-180 days,1748,2622.00
+202509,Midwest Distribution Center,Over 180 days,99812,145005.50
+202509,New England Cold Chain Hub,1-30 days,1118,2012.40
+202509,New England Cold Chain Hub,31-60 days,1478,23648.00
+202509,New England Cold Chain Hub,61-90 days,2584,3876.00
+202509,New England Cold Chain Hub,91-180 days,4248,8716.80
+202509,New England Cold Chain Hub,Over 180 days,84594,368234.75
+202509,Northeast Distribution Center,91-180 days,3703,18401.40
+202509,Northeast Distribution Center,Over 180 days,69481,105274.15
+202509,Southeast Distribution Center,61-90 days,1983,2974.50
+202509,Southeast Distribution Center,Over 180 days,95390,219772.25
+202509,Southern Distribution Center,1-30 days,564,1015.20
+202509,Southern Distribution Center,31-60 days,2714,11656.80
+202509,Southern Distribution Center,91-180 days,5832,23849.80
+202509,Southern Distribution Center,Over 180 days,152112,314565.15
+202509,Western Distribution Center,91-180 days,2301,17947.80
+202509,Western Distribution Center,Over 180 days,109021,234399.20
+202510,Midwest Distribution Center,61-90 days,1392,2088.00
+202510,Midwest Distribution Center,91-180 days,2247,11459.70
+202510,Midwest Distribution Center,Over 180 days,85956,132412.75
+202510,New England Cold Chain Hub,1-30 days,1148,18368.00
+202510,New England Cold Chain Hub,31-60 days,2254,3381.00
+202510,New England Cold Chain Hub,61-90 days,1125,4050.00
+202510,New England Cold Chain Hub,91-180 days,2277,2732.40
+202510,New England Cold Chain Hub,Over 180 days,83640,602357.75
+202510,Northeast Distribution Center,61-90 days,1638,12776.40
+202510,Northeast Distribution Center,91-180 days,1334,2401.20
+202510,Northeast Distribution Center,Over 180 days,86330,112888.45
+202510,Southeast Distribution Center,31-60 days,1666,2499.00
+202510,Southeast Distribution Center,Over 180 days,143081,341027.95
+202510,Southern Distribution Center,1-30 days,1999,8736.40
+202510,Southern Distribution Center,61-90 days,3090,15852.00
+202510,Southern Distribution Center,91-180 days,1435,2870.00
+202510,Southern Distribution Center,Over 180 days,152197,340616.90
+202510,Western Distribution Center,61-90 days,1860,14508.00
+202510,Western Distribution Center,Over 180 days,136695,251800.70
+202511,Midwest Distribution Center,31-60 days,1005,1507.50
+202511,Midwest Distribution Center,91-180 days,2944,14273.80
+202511,Midwest Distribution Center,Over 180 days,80913,104410.15
+202511,New England Cold Chain Hub,1-30 days,1869,2803.50
+202511,New England Cold Chain Hub,31-60 days,779,2804.40
+202511,New England Cold Chain Hub,91-180 days,5499,24571.80
+202511,New England Cold Chain Hub,Over 180 days,72704,410239.70
+202511,Northeast Distribution Center,31-60 days,1181,9211.80
+202511,Northeast Distribution Center,61-90 days,838,1508.40
+202511,Northeast Distribution Center,Over 180 days,85285,142693.70
+202511,Southeast Distribution Center,1-30 days,1346,2019.00
+202511,Southeast Distribution Center,Over 180 days,113813,272626.40
+202511,Southern Distribution Center,31-60 days,2165,11577.00
+202511,Southern Distribution Center,61-90 days,957,1914.00
+202511,Southern Distribution Center,Over 180 days,119718,264951.35
+202511,Western Distribution Center,31-60 days,1320,10296.00
+202511,Western Distribution Center,Over 180 days,104701,229182.05
+202512,Midwest Distribution Center,1-30 days,538,807.00
+202512,Midwest Distribution Center,91-180 days,2144,10513.70
+202512,Midwest Distribution Center,Over 180 days,141877,228888.60
+202512,New England Cold Chain Hub,1-30 days,442,1591.20
+202512,New England Cold Chain Hub,61-90 days,1324,1588.80
+202512,New England Cold Chain Hub,91-180 days,4788,49971.20
+202512,New England Cold Chain Hub,Over 180 days,89302,314043.00
+202512,Northeast Distribution Center,31-60 days,319,574.20
+202512,Northeast Distribution Center,Over 180 days,101325,175929.20
+202512,Southeast Distribution Center,Over 180 days,121296,283299.95
+202512,Southern Distribution Center,1-30 days,284,511.20
+202512,Southern Distribution Center,31-60 days,381,762.00
+202512,Southern Distribution Center,Over 180 days,113367,217211.20
+202512,Western Distribution Center,1-30 days,797,6216.60
+202512,Western Distribution Center,Over 180 days,105722,194075.60

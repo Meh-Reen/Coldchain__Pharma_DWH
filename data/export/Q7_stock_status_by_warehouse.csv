@@ -1,0 +1,696 @@
+monthkey,state,warehousename,stockstatus,combinations,stockvalueusd
+202301,GA,Southeast Distribution Center,Overstock,1,12783.60
+202301,IL,Midwest Distribution Center,Overstock,2,62664.50
+202301,MA,New England Cold Chain Hub,Overstock,1,20084.90
+202301,PA,Northeast Distribution Center,Overstock,1,43665.60
+202301,PA,Northeast Distribution Center,Stockout,1,6218.80
+202301,TX,Southern Distribution Center,Overstock,1,43102.40
+202301,TX,Southern Distribution Center,Stockout,1,21525.10
+202302,CA,Western Distribution Center,Healthy,6,98345.35
+202302,GA,Southeast Distribution Center,Healthy,4,81964.10
+202302,GA,Southeast Distribution Center,Overstock,2,33654.90
+202302,GA,Southeast Distribution Center,Stockout,1,14613.60
+202302,GA,Southeast Distribution Center,Stockout risk,2,11264.05
+202302,IL,Midwest Distribution Center,Healthy,4,121659.00
+202302,IL,Midwest Distribution Center,Overstock,2,28220.40
+202302,IL,Midwest Distribution Center,Stockout risk,3,37837.30
+202302,MA,New England Cold Chain Hub,Healthy,3,20484.85
+202302,MA,New England Cold Chain Hub,Overstock,4,412070.80
+202302,MA,New England Cold Chain Hub,Stockout risk,2,55073.80
+202302,PA,Northeast Distribution Center,Healthy,4,83625.50
+202302,PA,Northeast Distribution Center,Overstock,2,51950.60
+202302,PA,Northeast Distribution Center,Stockout risk,2,7663.70
+202302,TX,Southern Distribution Center,Healthy,6,87940.10
+202302,TX,Southern Distribution Center,Overstock,1,18698.00
+202302,TX,Southern Distribution Center,Stockout risk,2,7236.95
+202303,CA,Western Distribution Center,Healthy,4,36829.05
+202303,CA,Western Distribution Center,Overstock,2,17905.00
+202303,CA,Western Distribution Center,Stockout,2,17436.90
+202303,CA,Western Distribution Center,Stockout risk,4,28709.70
+202303,GA,Southeast Distribution Center,Healthy,4,42997.50
+202303,GA,Southeast Distribution Center,Overstock,2,20919.00
+202303,GA,Southeast Distribution Center,Stockout,1,5739.80
+202303,GA,Southeast Distribution Center,Stockout risk,5,111130.65
+202303,IL,Midwest Distribution Center,Healthy,2,27664.00
+202303,IL,Midwest Distribution Center,Overstock,4,28610.15
+202303,IL,Midwest Distribution Center,Stockout,1,5966.10
+202303,IL,Midwest Distribution Center,Stockout risk,5,39590.05
+202303,MA,New England Cold Chain Hub,Healthy,5,78449.90
+202303,MA,New England Cold Chain Hub,Overstock,4,210158.75
+202303,MA,New England Cold Chain Hub,Stockout risk,3,37255.45
+202303,PA,Northeast Distribution Center,Healthy,1,7509.60
+202303,PA,Northeast Distribution Center,Overstock,2,52677.90
+202303,PA,Northeast Distribution Center,Stockout risk,5,42134.20
+202303,TX,Southern Distribution Center,Healthy,3,43217.90
+202303,TX,Southern Distribution Center,Overstock,1,18093.00
+202303,TX,Southern Distribution Center,Stockout risk,4,26810.10
+202304,CA,Western Distribution Center,Healthy,5,110422.80
+202304,CA,Western Distribution Center,Overstock,2,9007.10
+202304,CA,Western Distribution Center,Stockout,2,107414.80
+202304,CA,Western Distribution Center,Stockout risk,8,71786.95
+202304,GA,Southeast Distribution Center,Healthy,3,14638.65
+202304,GA,Southeast Distribution Center,Overstock,4,52698.65
+202304,GA,Southeast Distribution Center,Stockout risk,6,35924.40
+202304,IL,Midwest Distribution Center,Healthy,6,132745.50
+202304,IL,Midwest Distribution Center,Overstock,2,26036.15
+202304,IL,Midwest Distribution Center,Stockout,1,35392.50
+202304,IL,Midwest Distribution Center,Stockout risk,4,15699.70
+202304,MA,New England Cold Chain Hub,Healthy,5,276330.20
+202304,MA,New England Cold Chain Hub,Overstock,3,198129.50
+202304,MA,New England Cold Chain Hub,Stockout risk,5,7267.95
+202304,PA,Northeast Distribution Center,Healthy,3,40248.60
+202304,PA,Northeast Distribution Center,Overstock,4,79006.05
+202304,PA,Northeast Distribution Center,Stockout risk,3,7839.30
+202304,TX,Southern Distribution Center,Overstock,2,28991.25
+202304,TX,Southern Distribution Center,Stockout risk,4,24754.90
+202305,CA,Western Distribution Center,Healthy,3,50494.80
+202305,CA,Western Distribution Center,Overstock,5,82410.90
+202305,CA,Western Distribution Center,Stockout,1,0.00
+202305,CA,Western Distribution Center,Stockout risk,12,99240.25
+202305,GA,Southeast Distribution Center,Healthy,3,26753.65
+202305,GA,Southeast Distribution Center,Overstock,1,15436.50
+202305,GA,Southeast Distribution Center,Stockout risk,7,44721.90
+202305,IL,Midwest Distribution Center,Healthy,5,94051.40
+202305,IL,Midwest Distribution Center,Overstock,5,87882.40
+202305,IL,Midwest Distribution Center,Stockout,1,0.00
+202305,IL,Midwest Distribution Center,Stockout risk,7,42503.50
+202305,MA,New England Cold Chain Hub,Healthy,6,121225.55
+202305,MA,New England Cold Chain Hub,Overstock,4,343366.80
+202305,MA,New England Cold Chain Hub,Stockout risk,4,56802.05
+202305,PA,Northeast Distribution Center,Healthy,4,42498.25
+202305,PA,Northeast Distribution Center,Overstock,2,72165.30
+202305,PA,Northeast Distribution Center,Stockout,1,25168.00
+202305,PA,Northeast Distribution Center,Stockout risk,3,19252.00
+202305,TX,Southern Distribution Center,Healthy,3,23741.35
+202305,TX,Southern Distribution Center,Overstock,2,27832.75
+202305,TX,Southern Distribution Center,Stockout risk,1,2979.00
+202306,CA,Western Distribution Center,Healthy,2,26141.60
+202306,CA,Western Distribution Center,Overstock,2,14594.10
+202306,CA,Western Distribution Center,Stockout risk,7,36971.80
+202306,GA,Southeast Distribution Center,Overstock,1,14763.00
+202306,GA,Southeast Distribution Center,Stockout risk,6,17378.90
+202306,IL,Midwest Distribution Center,Healthy,4,34668.60
+202306,IL,Midwest Distribution Center,Overstock,2,47688.00
+202306,IL,Midwest Distribution Center,Stockout,2,0.00
+202306,IL,Midwest Distribution Center,Stockout risk,5,33064.85
+202306,MA,New England Cold Chain Hub,Healthy,2,27188.10
+202306,MA,New England Cold Chain Hub,Overstock,3,282419.20
+202306,MA,New England Cold Chain Hub,Stockout risk,7,46468.05
+202306,PA,Northeast Distribution Center,Healthy,3,60220.40
+202306,PA,Northeast Distribution Center,Overstock,1,8412.30
+202306,PA,Northeast Distribution Center,Stockout risk,3,8790.40
+202306,TX,Southern Distribution Center,Overstock,2,26678.50
+202306,TX,Southern Distribution Center,Stockout,1,0.00
+202306,TX,Southern Distribution Center,Stockout risk,2,6457.85
+202307,CA,Western Distribution Center,Healthy,1,13954.60
+202307,CA,Western Distribution Center,Overstock,3,21644.95
+202307,CA,Western Distribution Center,Stockout,1,0.00
+202307,CA,Western Distribution Center,Stockout risk,6,44978.80
+202307,GA,Southeast Distribution Center,Healthy,3,14836.65
+202307,GA,Southeast Distribution Center,Overstock,4,45800.90
+202307,GA,Southeast Distribution Center,Stockout,1,0.00
+202307,GA,Southeast Distribution Center,Stockout risk,1,1202.25
+202307,IL,Midwest Distribution Center,Healthy,3,24294.20
+202307,IL,Midwest Distribution Center,Overstock,4,65359.80
+202307,IL,Midwest Distribution Center,Stockout,1,0.00
+202307,IL,Midwest Distribution Center,Stockout risk,2,8839.00
+202307,MA,New England Cold Chain Hub,Healthy,2,23676.90
+202307,MA,New England Cold Chain Hub,Overstock,4,257724.20
+202307,MA,New England Cold Chain Hub,Stockout,2,29641.90
+202307,MA,New England Cold Chain Hub,Stockout risk,1,1269.40
+202307,PA,Northeast Distribution Center,Overstock,5,239196.60
+202307,PA,Northeast Distribution Center,Stockout risk,4,15827.40
+202307,TX,Southern Distribution Center,Healthy,2,28892.00
+202307,TX,Southern Distribution Center,Overstock,4,39174.65
+202308,CA,Western Distribution Center,Healthy,6,35426.55
+202308,CA,Western Distribution Center,Overstock,4,39151.75
+202308,CA,Western Distribution Center,Stockout risk,2,12087.60
+202308,GA,Southeast Distribution Center,Healthy,5,92251.40
+202308,GA,Southeast Distribution Center,Overstock,3,30996.75
+202308,GA,Southeast Distribution Center,Stockout risk,2,1141.40
+202308,IL,Midwest Distribution Center,Healthy,1,5485.50
+202308,IL,Midwest Distribution Center,Overstock,7,88036.25
+202308,IL,Midwest Distribution Center,Stockout risk,3,9689.75
+202308,MA,New England Cold Chain Hub,Healthy,4,86924.80
+202308,MA,New England Cold Chain Hub,Overstock,7,205014.60
+202308,MA,New England Cold Chain Hub,Stockout risk,4,26947.85
+202308,PA,Northeast Distribution Center,Healthy,4,145576.70
+202308,PA,Northeast Distribution Center,Overstock,5,55494.25
+202308,PA,Northeast Distribution Center,Stockout risk,3,29832.80
+202308,TX,Southern Distribution Center,Healthy,3,12495.80
+202308,TX,Southern Distribution Center,Overstock,9,112963.20
+202308,TX,Southern Distribution Center,Stockout risk,1,14346.80
+202309,CA,Western Distribution Center,Healthy,5,40707.90
+202309,CA,Western Distribution Center,Overstock,3,34587.50
+202309,CA,Western Distribution Center,Stockout,1,0.00
+202309,CA,Western Distribution Center,Stockout risk,4,12009.50
+202309,GA,Southeast Distribution Center,Healthy,2,14579.65
+202309,GA,Southeast Distribution Center,Overstock,3,27562.80
+202309,GA,Southeast Distribution Center,Stockout risk,3,36709.65
+202309,IL,Midwest Distribution Center,Healthy,6,33590.85
+202309,IL,Midwest Distribution Center,Overstock,4,69850.00
+202309,IL,Midwest Distribution Center,Stockout risk,2,2559.00
+202309,MA,New England Cold Chain Hub,Healthy,4,22668.85
+202309,MA,New England Cold Chain Hub,Overstock,4,161610.20
+202309,MA,New England Cold Chain Hub,Stockout risk,5,40855.35
+202309,PA,Northeast Distribution Center,Healthy,2,82698.55
+202309,PA,Northeast Distribution Center,Overstock,4,48533.50
+202309,PA,Northeast Distribution Center,Stockout risk,5,15805.25
+202309,TX,Southern Distribution Center,Healthy,5,42303.30
+202309,TX,Southern Distribution Center,Overstock,4,53671.25
+202309,TX,Southern Distribution Center,Stockout risk,4,9579.35
+202310,CA,Western Distribution Center,Healthy,1,2827.50
+202310,CA,Western Distribution Center,Overstock,5,84537.90
+202310,CA,Western Distribution Center,Stockout risk,4,16537.70
+202310,GA,Southeast Distribution Center,Overstock,2,19799.90
+202310,GA,Southeast Distribution Center,Stockout,1,4829.00
+202310,GA,Southeast Distribution Center,Stockout risk,3,9499.00
+202310,IL,Midwest Distribution Center,Healthy,4,28197.25
+202310,IL,Midwest Distribution Center,Overstock,5,65113.60
+202310,IL,Midwest Distribution Center,Stockout,1,12857.00
+202310,IL,Midwest Distribution Center,Stockout risk,3,6780.15
+202310,MA,New England Cold Chain Hub,Overstock,6,262953.00
+202310,MA,New England Cold Chain Hub,Stockout risk,4,12768.85
+202310,PA,Northeast Distribution Center,Healthy,1,5780.00
+202310,PA,Northeast Distribution Center,Overstock,6,64131.80
+202310,PA,Northeast Distribution Center,Stockout risk,5,48209.15
+202310,TX,Southern Distribution Center,Healthy,3,27032.45
+202310,TX,Southern Distribution Center,Overstock,6,125143.75
+202310,TX,Southern Distribution Center,Stockout risk,5,17724.30
+202311,CA,Western Distribution Center,Healthy,2,15323.90
+202311,CA,Western Distribution Center,Overstock,7,52180.40
+202311,CA,Western Distribution Center,Stockout,3,19572.35
+202311,CA,Western Distribution Center,Stockout risk,2,11384.35
+202311,GA,Southeast Distribution Center,Healthy,2,47964.00
+202311,GA,Southeast Distribution Center,Overstock,5,58826.60
+202311,GA,Southeast Distribution Center,Stockout,1,9356.90
+202311,GA,Southeast Distribution Center,Stockout risk,2,8860.40
+202311,IL,Midwest Distribution Center,Healthy,2,12413.00
+202311,IL,Midwest Distribution Center,Overstock,9,237300.10
+202311,IL,Midwest Distribution Center,Stockout,1,0.00
+202311,IL,Midwest Distribution Center,Stockout risk,5,23257.60
+202311,MA,New England Cold Chain Hub,Healthy,5,91393.15
+202311,MA,New England Cold Chain Hub,Overstock,8,189702.15
+202311,MA,New England Cold Chain Hub,Stockout risk,2,5270.85
+202311,PA,Northeast Distribution Center,Healthy,4,49128.70
+202311,PA,Northeast Distribution Center,Overstock,8,147109.95
+202311,PA,Northeast Distribution Center,Stockout risk,3,8835.70
+202311,TX,Southern Distribution Center,Healthy,3,23396.40
+202311,TX,Southern Distribution Center,Overstock,6,97121.30
+202311,TX,Southern Distribution Center,Stockout risk,4,74653.15
+202312,CA,Western Distribution Center,Healthy,5,31781.35
+202312,CA,Western Distribution Center,Overstock,6,79158.35
+202312,CA,Western Distribution Center,Stockout,1,13407.60
+202312,CA,Western Distribution Center,Stockout risk,6,17044.55
+202312,GA,Southeast Distribution Center,Healthy,4,76216.80
+202312,GA,Southeast Distribution Center,Overstock,3,25787.05
+202312,GA,Southeast Distribution Center,Stockout risk,4,38404.30
+202312,IL,Midwest Distribution Center,Healthy,3,20144.90
+202312,IL,Midwest Distribution Center,Overstock,7,142720.50
+202312,IL,Midwest Distribution Center,Stockout risk,8,39375.65
+202312,MA,New England Cold Chain Hub,Healthy,4,27474.45
+202312,MA,New England Cold Chain Hub,Overstock,9,378390.80
+202312,MA,New England Cold Chain Hub,Stockout risk,5,56606.80
+202312,PA,Northeast Distribution Center,Healthy,4,50121.00
+202312,PA,Northeast Distribution Center,Overstock,4,39492.90
+202312,PA,Northeast Distribution Center,Stockout,1,11884.40
+202312,PA,Northeast Distribution Center,Stockout risk,6,49706.60
+202312,TX,Southern Distribution Center,Healthy,1,5328.70
+202312,TX,Southern Distribution Center,Overstock,7,131795.75
+202312,TX,Southern Distribution Center,Stockout risk,5,17488.50
+202401,CA,Western Distribution Center,Healthy,2,20852.80
+202401,CA,Western Distribution Center,Overstock,4,28660.15
+202401,CA,Western Distribution Center,Stockout,1,0.00
+202401,CA,Western Distribution Center,Stockout risk,7,87671.95
+202401,GA,Southeast Distribution Center,Healthy,3,31197.80
+202401,GA,Southeast Distribution Center,Overstock,2,29274.00
+202401,GA,Southeast Distribution Center,Stockout,1,9434.10
+202401,GA,Southeast Distribution Center,Stockout risk,6,24337.40
+202401,IL,Midwest Distribution Center,Healthy,6,104913.40
+202401,IL,Midwest Distribution Center,Overstock,6,97457.80
+202401,IL,Midwest Distribution Center,Stockout risk,4,17635.80
+202401,MA,New England Cold Chain Hub,Healthy,2,216319.10
+202401,MA,New England Cold Chain Hub,Overstock,10,198505.95
+202401,MA,New England Cold Chain Hub,Stockout risk,6,38725.10
+202401,PA,Northeast Distribution Center,Healthy,5,104401.55
+202401,PA,Northeast Distribution Center,Overstock,4,36215.70
+202401,PA,Northeast Distribution Center,Stockout,1,24647.70
+202401,PA,Northeast Distribution Center,Stockout risk,7,32871.80
+202401,TX,Southern Distribution Center,Healthy,1,7506.45
+202401,TX,Southern Distribution Center,Overstock,9,247709.90
+202401,TX,Southern Distribution Center,Stockout risk,3,6869.85
+202402,CA,Western Distribution Center,Healthy,5,38112.80
+202402,CA,Western Distribution Center,Overstock,6,55452.95
+202402,CA,Western Distribution Center,Stockout,1,0.00
+202402,CA,Western Distribution Center,Stockout risk,1,34852.40
+202402,GA,Southeast Distribution Center,Healthy,3,40812.60
+202402,GA,Southeast Distribution Center,Overstock,2,27827.90
+202402,GA,Southeast Distribution Center,Stockout risk,6,12283.20
+202402,IL,Midwest Distribution Center,Healthy,3,67448.30
+202402,IL,Midwest Distribution Center,Overstock,7,91222.10
+202402,IL,Midwest Distribution Center,Stockout risk,6,13431.65
+202402,MA,New England Cold Chain Hub,Healthy,2,12854.50
+202402,MA,New England Cold Chain Hub,Overstock,9,249634.40
+202402,MA,New England Cold Chain Hub,Stockout risk,6,103798.20
+202402,PA,Northeast Distribution Center,Healthy,4,165807.60
+202402,PA,Northeast Distribution Center,Overstock,4,33140.05
+202402,PA,Northeast Distribution Center,Stockout risk,6,54140.70
+202402,TX,Southern Distribution Center,Healthy,1,52219.20
+202402,TX,Southern Distribution Center,Overstock,10,203003.20
+202402,TX,Southern Distribution Center,Stockout risk,2,6044.40
+202403,CA,Western Distribution Center,Healthy,7,68793.80
+202403,CA,Western Distribution Center,Overstock,5,109673.80
+202403,CA,Western Distribution Center,Stockout,1,5080.40
+202403,CA,Western Distribution Center,Stockout risk,7,41975.65
+202403,GA,Southeast Distribution Center,Healthy,3,27027.00
+202403,GA,Southeast Distribution Center,Overstock,2,26456.40
+202403,GA,Southeast Distribution Center,Stockout risk,2,12395.30
+202403,IL,Midwest Distribution Center,Healthy,3,71902.60
+202403,IL,Midwest Distribution Center,Overstock,9,197146.90
+202403,IL,Midwest Distribution Center,Stockout risk,5,36405.25
+202403,MA,New England Cold Chain Hub,Healthy,5,219666.00
+202403,MA,New England Cold Chain Hub,Overstock,10,202213.90
+202403,MA,New England Cold Chain Hub,Stockout,1,4628.00
+202403,MA,New England Cold Chain Hub,Stockout risk,2,3083.30
+202403,PA,Northeast Distribution Center,Healthy,7,96024.70
+202403,PA,Northeast Distribution Center,Overstock,7,64159.00
+202403,PA,Northeast Distribution Center,Stockout risk,5,75220.00
+202403,TX,Southern Distribution Center,Healthy,7,139044.20
+202403,TX,Southern Distribution Center,Overstock,9,261563.10
+202403,TX,Southern Distribution Center,Stockout risk,3,7890.50
+202404,CA,Western Distribution Center,Healthy,6,72668.40
+202404,CA,Western Distribution Center,Overstock,5,190835.50
+202404,CA,Western Distribution Center,Stockout risk,7,22202.70
+202404,GA,Southeast Distribution Center,Healthy,2,14134.85
+202404,GA,Southeast Distribution Center,Overstock,2,24862.00
+202404,GA,Southeast Distribution Center,Stockout risk,1,453.60
+202404,IL,Midwest Distribution Center,Healthy,7,208920.90
+202404,IL,Midwest Distribution Center,Overstock,6,124941.30
+202404,IL,Midwest Distribution Center,Stockout,1,4450.55
+202404,IL,Midwest Distribution Center,Stockout risk,2,7235.75
+202404,MA,New England Cold Chain Hub,Healthy,3,105560.55
+202404,MA,New England Cold Chain Hub,Overstock,11,438819.60
+202404,MA,New England Cold Chain Hub,Stockout risk,5,38749.40
+202404,PA,Northeast Distribution Center,Healthy,6,45133.20
+202404,PA,Northeast Distribution Center,Overstock,5,103133.35
+202404,PA,Northeast Distribution Center,Stockout,1,5103.15
+202404,PA,Northeast Distribution Center,Stockout risk,8,55518.60
+202404,TX,Southern Distribution Center,Healthy,4,125354.40
+202404,TX,Southern Distribution Center,Overstock,9,150164.70
+202404,TX,Southern Distribution Center,Stockout risk,3,14852.50
+202405,CA,Western Distribution Center,Healthy,3,80961.80
+202405,CA,Western Distribution Center,Overstock,6,125213.30
+202405,CA,Western Distribution Center,Stockout risk,3,5233.20
+202405,GA,Southeast Distribution Center,Healthy,2,76945.80
+202405,GA,Southeast Distribution Center,Overstock,3,36676.35
+202405,GA,Southeast Distribution Center,Stockout,1,52209.00
+202405,GA,Southeast Distribution Center,Stockout risk,1,2546.25
+202405,IL,Midwest Distribution Center,Healthy,6,101114.35
+202405,IL,Midwest Distribution Center,Overstock,5,80196.50
+202405,IL,Midwest Distribution Center,Stockout risk,6,155849.10
+202405,MA,New England Cold Chain Hub,Healthy,2,217848.00
+202405,MA,New England Cold Chain Hub,Overstock,15,469788.95
+202405,MA,New England Cold Chain Hub,Stockout,1,0.00
+202405,MA,New England Cold Chain Hub,Stockout risk,3,9454.00
+202405,PA,Northeast Distribution Center,Healthy,6,31522.65
+202405,PA,Northeast Distribution Center,Overstock,4,104598.60
+202405,PA,Northeast Distribution Center,Stockout,2,93661.50
+202405,PA,Northeast Distribution Center,Stockout risk,5,14338.45
+202405,TX,Southern Distribution Center,Healthy,2,84455.05
+202405,TX,Southern Distribution Center,Overstock,12,190822.95
+202405,TX,Southern Distribution Center,Stockout risk,4,15906.75
+202406,CA,Western Distribution Center,Healthy,3,69740.70
+202406,CA,Western Distribution Center,Overstock,4,83165.60
+202406,CA,Western Distribution Center,Stockout risk,3,88844.80
+202406,GA,Southeast Distribution Center,Healthy,3,48094.65
+202406,GA,Southeast Distribution Center,Overstock,3,28471.50
+202406,GA,Southeast Distribution Center,Stockout risk,4,58940.95
+202406,IL,Midwest Distribution Center,Healthy,2,12744.10
+202406,IL,Midwest Distribution Center,Overstock,8,165932.50
+202406,IL,Midwest Distribution Center,Stockout risk,5,86858.30
+202406,MA,New England Cold Chain Hub,Healthy,1,96096.00
+202406,MA,New England Cold Chain Hub,Overstock,14,510758.70
+202406,MA,New England Cold Chain Hub,Stockout,1,0.00
+202406,MA,New England Cold Chain Hub,Stockout risk,2,4364.90
+202406,PA,Northeast Distribution Center,Healthy,5,35207.10
+202406,PA,Northeast Distribution Center,Overstock,6,109612.55
+202406,PA,Northeast Distribution Center,Stockout risk,4,45235.50
+202406,TX,Southern Distribution Center,Healthy,5,103193.75
+202406,TX,Southern Distribution Center,Overstock,9,177203.75
+202406,TX,Southern Distribution Center,Stockout risk,1,84.00
+202407,CA,Western Distribution Center,Healthy,1,45182.40
+202407,CA,Western Distribution Center,Overstock,6,95028.30
+202407,CA,Western Distribution Center,Stockout,2,25632.70
+202407,CA,Western Distribution Center,Stockout risk,4,25371.45
+202407,GA,Southeast Distribution Center,Overstock,3,26841.80
+202407,GA,Southeast Distribution Center,Stockout,3,132866.50
+202407,GA,Southeast Distribution Center,Stockout risk,2,20982.00
+202407,IL,Midwest Distribution Center,Healthy,3,30914.00
+202407,IL,Midwest Distribution Center,Overstock,8,147205.10
+202407,IL,Midwest Distribution Center,Stockout risk,3,39036.20
+202407,MA,New England Cold Chain Hub,Healthy,5,34171.10
+202407,MA,New England Cold Chain Hub,Overstock,12,463207.70
+202407,MA,New England Cold Chain Hub,Stockout,1,8971.60
+202407,MA,New England Cold Chain Hub,Stockout risk,1,8668.00
+202407,PA,Northeast Distribution Center,Healthy,6,115340.80
+202407,PA,Northeast Distribution Center,Overstock,6,111162.40
+202407,PA,Northeast Distribution Center,Stockout risk,4,15346.30
+202407,TX,Southern Distribution Center,Healthy,2,19677.60
+202407,TX,Southern Distribution Center,Overstock,10,217243.30
+202407,TX,Southern Distribution Center,Stockout risk,3,11554.25
+202408,CA,Western Distribution Center,Healthy,3,16857.30
+202408,CA,Western Distribution Center,Overstock,7,130159.00
+202408,CA,Western Distribution Center,Stockout risk,3,26111.50
+202408,GA,Southeast Distribution Center,Healthy,2,26310.60
+202408,GA,Southeast Distribution Center,Overstock,8,228374.05
+202408,IL,Midwest Distribution Center,Healthy,3,22088.10
+202408,IL,Midwest Distribution Center,Overstock,9,151712.90
+202408,IL,Midwest Distribution Center,Stockout risk,2,5100.60
+202408,MA,New England Cold Chain Hub,Healthy,6,69556.00
+202408,MA,New England Cold Chain Hub,Overstock,14,503660.10
+202408,MA,New England Cold Chain Hub,Stockout risk,4,12251.40
+202408,PA,Northeast Distribution Center,Healthy,5,86175.55
+202408,PA,Northeast Distribution Center,Overstock,10,144218.70
+202408,PA,Northeast Distribution Center,Stockout,1,0.00
+202408,PA,Northeast Distribution Center,Stockout risk,3,12063.15
+202408,TX,Southern Distribution Center,Healthy,1,41641.60
+202408,TX,Southern Distribution Center,Overstock,10,176891.35
+202408,TX,Southern Distribution Center,Stockout risk,4,22364.70
+202409,CA,Western Distribution Center,Healthy,6,56262.90
+202409,CA,Western Distribution Center,Overstock,7,139787.70
+202409,CA,Western Distribution Center,Stockout,1,0.00
+202409,CA,Western Distribution Center,Stockout risk,3,13885.30
+202409,GA,Southeast Distribution Center,Healthy,4,96651.85
+202409,GA,Southeast Distribution Center,Overstock,6,63891.45
+202409,GA,Southeast Distribution Center,Stockout risk,5,26437.80
+202409,IL,Midwest Distribution Center,Healthy,2,25259.90
+202409,IL,Midwest Distribution Center,Overstock,9,180812.70
+202409,IL,Midwest Distribution Center,Stockout risk,2,3472.00
+202409,MA,New England Cold Chain Hub,Healthy,7,51832.75
+202409,MA,New England Cold Chain Hub,Overstock,11,413180.90
+202409,MA,New England Cold Chain Hub,Stockout,1,0.00
+202409,MA,New England Cold Chain Hub,Stockout risk,4,31904.90
+202409,PA,Northeast Distribution Center,Healthy,6,144835.05
+202409,PA,Northeast Distribution Center,Overstock,9,157398.00
+202409,PA,Northeast Distribution Center,Stockout risk,5,11930.95
+202409,TX,Southern Distribution Center,Healthy,6,82360.50
+202409,TX,Southern Distribution Center,Overstock,9,144689.75
+202409,TX,Southern Distribution Center,Stockout,1,0.00
+202409,TX,Southern Distribution Center,Stockout risk,2,44007.75
+202410,CA,Western Distribution Center,Healthy,3,53436.40
+202410,CA,Western Distribution Center,Overstock,6,131223.65
+202410,CA,Western Distribution Center,Stockout,1,0.00
+202410,CA,Western Distribution Center,Stockout risk,7,19638.60
+202410,GA,Southeast Distribution Center,Healthy,3,13626.85
+202410,GA,Southeast Distribution Center,Overstock,4,45175.50
+202410,GA,Southeast Distribution Center,Stockout risk,5,28355.65
+202410,IL,Midwest Distribution Center,Healthy,3,56210.20
+202410,IL,Midwest Distribution Center,Overstock,10,158578.10
+202410,IL,Midwest Distribution Center,Stockout risk,2,10686.80
+202410,MA,New England Cold Chain Hub,Healthy,4,115851.70
+202410,MA,New England Cold Chain Hub,Overstock,11,285666.10
+202410,MA,New England Cold Chain Hub,Stockout risk,6,10028.45
+202410,PA,Northeast Distribution Center,Healthy,2,7247.75
+202410,PA,Northeast Distribution Center,Overstock,9,147680.00
+202410,PA,Northeast Distribution Center,Stockout risk,6,55283.60
+202410,TX,Southern Distribution Center,Healthy,6,36282.05
+202410,TX,Southern Distribution Center,Overstock,10,161816.10
+202410,TX,Southern Distribution Center,Stockout,2,63822.95
+202410,TX,Southern Distribution Center,Stockout risk,1,3635.10
+202411,CA,Western Distribution Center,Healthy,1,5144.25
+202411,CA,Western Distribution Center,Overstock,7,104813.10
+202411,CA,Western Distribution Center,Stockout risk,5,52253.15
+202411,GA,Southeast Distribution Center,Healthy,1,6814.80
+202411,GA,Southeast Distribution Center,Overstock,8,75601.15
+202411,GA,Southeast Distribution Center,Stockout risk,2,2229.20
+202411,IL,Midwest Distribution Center,Healthy,5,90125.65
+202411,IL,Midwest Distribution Center,Overstock,9,201675.70
+202411,IL,Midwest Distribution Center,Stockout risk,3,12662.30
+202411,MA,New England Cold Chain Hub,Healthy,4,44707.30
+202411,MA,New England Cold Chain Hub,Overstock,13,418842.85
+202411,MA,New England Cold Chain Hub,Stockout,1,13643.10
+202411,MA,New England Cold Chain Hub,Stockout risk,3,6855.80
+202411,PA,Northeast Distribution Center,Healthy,6,25486.70
+202411,PA,Northeast Distribution Center,Overstock,6,128673.50
+202411,PA,Northeast Distribution Center,Stockout risk,5,18576.65
+202411,TX,Southern Distribution Center,Healthy,2,8715.20
+202411,TX,Southern Distribution Center,Overstock,11,162162.65
+202411,TX,Southern Distribution Center,Stockout risk,5,58359.35
+202412,CA,Western Distribution Center,Healthy,4,22559.20
+202412,CA,Western Distribution Center,Overstock,9,155201.90
+202412,CA,Western Distribution Center,Stockout risk,4,6950.30
+202412,GA,Southeast Distribution Center,Healthy,8,54846.30
+202412,GA,Southeast Distribution Center,Overstock,3,36430.80
+202412,GA,Southeast Distribution Center,Stockout,2,83359.60
+202412,GA,Southeast Distribution Center,Stockout risk,4,15457.00
+202412,IL,Midwest Distribution Center,Healthy,6,66546.80
+202412,IL,Midwest Distribution Center,Overstock,7,88084.40
+202412,IL,Midwest Distribution Center,Stockout risk,9,126970.05
+202412,MA,New England Cold Chain Hub,Healthy,2,13650.50
+202412,MA,New England Cold Chain Hub,Overstock,12,393756.55
+202412,MA,New England Cold Chain Hub,Stockout,1,0.00
+202412,MA,New England Cold Chain Hub,Stockout risk,8,82916.65
+202412,PA,Northeast Distribution Center,Healthy,7,60821.00
+202412,PA,Northeast Distribution Center,Overstock,6,145818.90
+202412,PA,Northeast Distribution Center,Stockout,1,50270.40
+202412,PA,Northeast Distribution Center,Stockout risk,3,28017.70
+202412,TX,Southern Distribution Center,Healthy,5,43846.75
+202412,TX,Southern Distribution Center,Overstock,12,161386.25
+202412,TX,Southern Distribution Center,Stockout risk,2,12981.30
+202501,CA,Western Distribution Center,Healthy,4,26548.40
+202501,CA,Western Distribution Center,Overstock,8,153828.10
+202501,CA,Western Distribution Center,Stockout risk,6,22686.60
+202501,GA,Southeast Distribution Center,Healthy,6,95068.00
+202501,GA,Southeast Distribution Center,Overstock,2,30018.90
+202501,GA,Southeast Distribution Center,Stockout risk,10,48342.90
+202501,IL,Midwest Distribution Center,Healthy,4,8748.00
+202501,IL,Midwest Distribution Center,Overstock,8,87091.95
+202501,IL,Midwest Distribution Center,Stockout risk,8,53285.85
+202501,MA,New England Cold Chain Hub,Healthy,5,35568.05
+202501,MA,New England Cold Chain Hub,Overstock,11,308817.80
+202501,MA,New England Cold Chain Hub,Stockout risk,5,10707.00
+202501,PA,Northeast Distribution Center,Healthy,4,68034.90
+202501,PA,Northeast Distribution Center,Overstock,7,199942.80
+202501,PA,Northeast Distribution Center,Stockout,3,30039.60
+202501,PA,Northeast Distribution Center,Stockout risk,8,80237.20
+202501,TX,Southern Distribution Center,Healthy,4,24429.40
+202501,TX,Southern Distribution Center,Overstock,12,213196.65
+202501,TX,Southern Distribution Center,Stockout risk,7,23917.05
+202502,CA,Western Distribution Center,Healthy,3,40819.20
+202502,CA,Western Distribution Center,Overstock,8,148291.50
+202502,CA,Western Distribution Center,Stockout,1,10661.20
+202502,CA,Western Distribution Center,Stockout risk,6,14232.65
+202502,GA,Southeast Distribution Center,Healthy,2,17605.25
+202502,GA,Southeast Distribution Center,Overstock,5,54402.95
+202502,GA,Southeast Distribution Center,Stockout,1,0.00
+202502,GA,Southeast Distribution Center,Stockout risk,9,47993.15
+202502,IL,Midwest Distribution Center,Healthy,5,35309.00
+202502,IL,Midwest Distribution Center,Overstock,10,166384.40
+202502,IL,Midwest Distribution Center,Stockout risk,3,6552.85
+202502,MA,New England Cold Chain Hub,Healthy,6,196949.90
+202502,MA,New England Cold Chain Hub,Overstock,11,212840.15
+202502,MA,New England Cold Chain Hub,Stockout,3,25251.60
+202502,MA,New England Cold Chain Hub,Stockout risk,4,14081.15
+202502,PA,Northeast Distribution Center,Healthy,5,114623.60
+202502,PA,Northeast Distribution Center,Overstock,6,89976.40
+202502,PA,Northeast Distribution Center,Stockout,2,14736.75
+202502,PA,Northeast Distribution Center,Stockout risk,10,58501.00
+202502,TX,Southern Distribution Center,Healthy,4,28711.50
+202502,TX,Southern Distribution Center,Overstock,10,135277.65
+202502,TX,Southern Distribution Center,Stockout risk,6,67870.25
+202503,CA,Western Distribution Center,Healthy,1,19749.60
+202503,CA,Western Distribution Center,Overstock,11,149936.05
+202503,CA,Western Distribution Center,Stockout,1,0.00
+202503,CA,Western Distribution Center,Stockout risk,2,5330.05
+202503,GA,Southeast Distribution Center,Healthy,3,11463.70
+202503,GA,Southeast Distribution Center,Overstock,8,176442.00
+202503,GA,Southeast Distribution Center,Stockout,1,8274.00
+202503,GA,Southeast Distribution Center,Stockout risk,4,13120.90
+202503,IL,Midwest Distribution Center,Healthy,5,61373.80
+202503,IL,Midwest Distribution Center,Overstock,9,210858.10
+202503,IL,Midwest Distribution Center,Stockout risk,3,11815.10
+202503,MA,New England Cold Chain Hub,Healthy,6,33825.25
+202503,MA,New England Cold Chain Hub,Overstock,10,268839.65
+202503,MA,New England Cold Chain Hub,Stockout,2,50432.80
+202503,MA,New England Cold Chain Hub,Stockout risk,8,88260.75
+202503,PA,Northeast Distribution Center,Healthy,5,98044.10
+202503,PA,Northeast Distribution Center,Overstock,7,91690.70
+202503,PA,Northeast Distribution Center,Stockout risk,6,10926.95
+202503,TX,Southern Distribution Center,Healthy,7,74288.20
+202503,TX,Southern Distribution Center,Overstock,9,187597.35
+202503,TX,Southern Distribution Center,Stockout,2,90234.15
+202503,TX,Southern Distribution Center,Stockout risk,5,20899.80
+202504,CA,Western Distribution Center,Healthy,1,4380.60
+202504,CA,Western Distribution Center,Overstock,14,263349.75
+202504,CA,Western Distribution Center,Stockout risk,1,7181.20
+202504,GA,Southeast Distribution Center,Healthy,5,65561.95
+202504,GA,Southeast Distribution Center,Overstock,6,92996.05
+202504,GA,Southeast Distribution Center,Stockout risk,6,21608.60
+202504,IL,Midwest Distribution Center,Healthy,7,55623.90
+202504,IL,Midwest Distribution Center,Overstock,5,113032.10
+202504,IL,Midwest Distribution Center,Stockout risk,5,79871.70
+202504,MA,New England Cold Chain Hub,Healthy,5,127957.50
+202504,MA,New England Cold Chain Hub,Overstock,7,307177.70
+202504,MA,New England Cold Chain Hub,Stockout risk,9,97852.65
+202504,PA,Northeast Distribution Center,Healthy,5,124470.10
+202504,PA,Northeast Distribution Center,Overstock,8,88358.00
+202504,PA,Northeast Distribution Center,Stockout risk,4,20994.90
+202504,TX,Southern Distribution Center,Healthy,8,103599.60
+202504,TX,Southern Distribution Center,Overstock,8,182332.80
+202504,TX,Southern Distribution Center,Stockout risk,5,28662.65
+202505,CA,Western Distribution Center,Healthy,3,73929.30
+202505,CA,Western Distribution Center,Overstock,11,133451.60
+202505,CA,Western Distribution Center,Stockout,1,8825.60
+202505,CA,Western Distribution Center,Stockout risk,3,13099.00
+202505,GA,Southeast Distribution Center,Healthy,1,3544.50
+202505,GA,Southeast Distribution Center,Overstock,5,62044.80
+202505,GA,Southeast Distribution Center,Stockout risk,7,29564.90
+202505,IL,Midwest Distribution Center,Healthy,7,96202.95
+202505,IL,Midwest Distribution Center,Overstock,6,59702.60
+202505,IL,Midwest Distribution Center,Stockout,1,4001.80
+202505,IL,Midwest Distribution Center,Stockout risk,6,26832.30
+202505,MA,New England Cold Chain Hub,Healthy,6,331279.25
+202505,MA,New England Cold Chain Hub,Overstock,9,202355.50
+202505,MA,New England Cold Chain Hub,Stockout risk,1,246.40
+202505,PA,Northeast Distribution Center,Healthy,6,70535.70
+202505,PA,Northeast Distribution Center,Overstock,5,47475.80
+202505,PA,Northeast Distribution Center,Stockout risk,7,52035.80
+202505,TX,Southern Distribution Center,Healthy,4,34184.25
+202505,TX,Southern Distribution Center,Overstock,10,266088.75
+202505,TX,Southern Distribution Center,Stockout risk,8,47773.90
+202506,CA,Western Distribution Center,Healthy,2,5881.05
+202506,CA,Western Distribution Center,Overstock,10,123710.05
+202506,CA,Western Distribution Center,Stockout risk,4,44967.45
+202506,GA,Southeast Distribution Center,Healthy,1,724.90
+202506,GA,Southeast Distribution Center,Overstock,4,57830.40
+202506,GA,Southeast Distribution Center,Stockout,2,63550.50
+202506,GA,Southeast Distribution Center,Stockout risk,3,5785.55
+202506,IL,Midwest Distribution Center,Healthy,5,42383.00
+202506,IL,Midwest Distribution Center,Overstock,4,39932.40
+202506,IL,Midwest Distribution Center,Stockout risk,7,24185.60
+202506,MA,New England Cold Chain Hub,Healthy,4,239056.10
+202506,MA,New England Cold Chain Hub,Overstock,10,255912.35
+202506,MA,New England Cold Chain Hub,Stockout risk,4,91584.45
+202506,PA,Northeast Distribution Center,Healthy,1,23220.60
+202506,PA,Northeast Distribution Center,Overstock,7,71630.45
+202506,PA,Northeast Distribution Center,Stockout,1,0.00
+202506,PA,Northeast Distribution Center,Stockout risk,5,20003.60
+202506,TX,Southern Distribution Center,Healthy,4,39304.55
+202506,TX,Southern Distribution Center,Overstock,10,320745.10
+202506,TX,Southern Distribution Center,Stockout risk,5,14225.05
+202507,CA,Western Distribution Center,Healthy,1,503.80
+202507,CA,Western Distribution Center,Overstock,13,197060.70
+202507,CA,Western Distribution Center,Stockout risk,5,37452.25
+202507,GA,Southeast Distribution Center,Healthy,3,10663.25
+202507,GA,Southeast Distribution Center,Overstock,7,169875.20
+202507,GA,Southeast Distribution Center,Stockout risk,1,16262.40
+202507,IL,Midwest Distribution Center,Healthy,1,4940.00
+202507,IL,Midwest Distribution Center,Overstock,6,58223.10
+202507,IL,Midwest Distribution Center,Stockout,2,20581.20
+202507,IL,Midwest Distribution Center,Stockout risk,4,17831.90
+202507,MA,New England Cold Chain Hub,Healthy,9,151219.85
+202507,MA,New England Cold Chain Hub,Overstock,8,293011.00
+202507,MA,New England Cold Chain Hub,Stockout risk,2,31368.80
+202507,PA,Northeast Distribution Center,Overstock,9,90438.15
+202507,PA,Northeast Distribution Center,Stockout,1,0.00
+202507,PA,Northeast Distribution Center,Stockout risk,1,3617.60
+202507,TX,Southern Distribution Center,Healthy,6,66733.15
+202507,TX,Southern Distribution Center,Overstock,16,376691.45
+202507,TX,Southern Distribution Center,Stockout risk,4,8290.70
+202508,CA,Western Distribution Center,Healthy,4,16981.40
+202508,CA,Western Distribution Center,Overstock,11,164443.95
+202508,CA,Western Distribution Center,Stockout risk,1,31076.00
+202508,GA,Southeast Distribution Center,Healthy,1,7763.00
+202508,GA,Southeast Distribution Center,Overstock,7,164227.90
+202508,GA,Southeast Distribution Center,Stockout risk,4,12580.90
+202508,IL,Midwest Distribution Center,Healthy,1,3380.00
+202508,IL,Midwest Distribution Center,Overstock,9,105767.70
+202508,IL,Midwest Distribution Center,Stockout risk,3,3060.70
+202508,MA,New England Cold Chain Hub,Healthy,10,105252.05
+202508,MA,New England Cold Chain Hub,Overstock,7,270233.00
+202508,MA,New England Cold Chain Hub,Stockout risk,5,17736.45
+202508,PA,Northeast Distribution Center,Healthy,3,18163.60
+202508,PA,Northeast Distribution Center,Overstock,9,99331.00
+202508,TX,Southern Distribution Center,Healthy,9,102923.40
+202508,TX,Southern Distribution Center,Overstock,12,290328.60
+202508,TX,Southern Distribution Center,Stockout,1,3611.20
+202508,TX,Southern Distribution Center,Stockout risk,3,21849.50
+202509,CA,Western Distribution Center,Healthy,5,103195.20
+202509,CA,Western Distribution Center,Overstock,9,127498.60
+202509,CA,Western Distribution Center,Stockout risk,3,21653.20
+202509,GA,Southeast Distribution Center,Healthy,3,23170.90
+202509,GA,Southeast Distribution Center,Overstock,9,197013.85
+202509,GA,Southeast Distribution Center,Stockout risk,1,2562.00
+202509,IL,Midwest Distribution Center,Healthy,4,36362.85
+202509,IL,Midwest Distribution Center,Overstock,9,113287.45
+202509,IL,Midwest Distribution Center,Stockout risk,1,252.00
+202509,MA,New England Cold Chain Hub,Healthy,7,60407.40
+202509,MA,New England Cold Chain Hub,Overstock,6,334474.10
+202509,MA,New England Cold Chain Hub,Stockout risk,7,11606.45
+202509,PA,Northeast Distribution Center,Healthy,3,24188.50
+202509,PA,Northeast Distribution Center,Overstock,8,91265.00
+202509,PA,Northeast Distribution Center,Stockout risk,3,8222.05
+202509,TX,Southern Distribution Center,Healthy,11,116839.20
+202509,TX,Southern Distribution Center,Overstock,10,221402.25
+202509,TX,Southern Distribution Center,Stockout,1,0.00
+202509,TX,Southern Distribution Center,Stockout risk,4,12845.50
+202510,CA,Western Distribution Center,Healthy,10,139503.60
+202510,CA,Western Distribution Center,Overstock,8,114915.80
+202510,CA,Western Distribution Center,Stockout,1,7241.30
+202510,CA,Western Distribution Center,Stockout risk,1,4648.00
+202510,GA,Southeast Distribution Center,Healthy,7,118350.90
+202510,GA,Southeast Distribution Center,Overstock,8,215148.70
+202510,GA,Southeast Distribution Center,Stockout risk,2,10027.35
+202510,IL,Midwest Distribution Center,Healthy,5,76908.20
+202510,IL,Midwest Distribution Center,Overstock,6,47561.20
+202510,IL,Midwest Distribution Center,Stockout risk,4,21491.05
+202510,MA,New England Cold Chain Hub,Healthy,4,175481.00
+202510,MA,New England Cold Chain Hub,Overstock,6,437585.70
+202510,MA,New England Cold Chain Hub,Stockout risk,5,17822.45
+202510,PA,Northeast Distribution Center,Healthy,3,41406.50
+202510,PA,Northeast Distribution Center,Overstock,8,66630.00
+202510,PA,Northeast Distribution Center,Stockout,1,7254.00
+202510,PA,Northeast Distribution Center,Stockout risk,3,12775.55
+202510,TX,Southern Distribution Center,Healthy,6,61128.90
+202510,TX,Southern Distribution Center,Overstock,11,279677.20
+202510,TX,Southern Distribution Center,Stockout,1,0.00
+202510,TX,Southern Distribution Center,Stockout risk,9,27269.20
+202511,CA,Western Distribution Center,Healthy,5,98813.70
+202511,CA,Western Distribution Center,Overstock,9,99941.40
+202511,CA,Western Distribution Center,Stockout risk,8,40722.95
+202511,GA,Southeast Distribution Center,Healthy,4,83229.40
+202511,GA,Southeast Distribution Center,Overstock,7,162735.00
+202511,GA,Southeast Distribution Center,Stockout risk,8,28681.00
+202511,IL,Midwest Distribution Center,Healthy,5,28793.10
+202511,IL,Midwest Distribution Center,Overstock,7,71808.25
+202511,IL,Midwest Distribution Center,Stockout risk,5,19590.10
+202511,MA,New England Cold Chain Hub,Healthy,3,55387.80
+202511,MA,New England Cold Chain Hub,Overstock,7,368892.70
+202511,MA,New England Cold Chain Hub,Stockout risk,3,16138.90
+202511,PA,Northeast Distribution Center,Healthy,4,45366.35
+202511,PA,Northeast Distribution Center,Overstock,6,68155.95
+202511,PA,Northeast Distribution Center,Stockout risk,7,39891.60
+202511,TX,Southern Distribution Center,Healthy,4,57906.05
+202511,TX,Southern Distribution Center,Overstock,10,188466.05
+202511,TX,Southern Distribution Center,Stockout risk,11,32070.25
+202512,CA,Western Distribution Center,Healthy,2,12975.80
+202512,CA,Western Distribution Center,Overstock,12,138600.95
+202512,CA,Western Distribution Center,Stockout risk,7,48715.45
+202512,GA,Southeast Distribution Center,Healthy,3,53179.50
+202512,GA,Southeast Distribution Center,Overstock,8,143429.50
+202512,GA,Southeast Distribution Center,Stockout,2,48441.50
+202512,GA,Southeast Distribution Center,Stockout risk,6,38249.45
+202512,IL,Midwest Distribution Center,Healthy,9,52440.45
+202512,IL,Midwest Distribution Center,Overstock,8,157199.15
+202512,IL,Midwest Distribution Center,Stockout,1,7004.70
+202512,IL,Midwest Distribution Center,Stockout risk,4,23565.00
+202512,MA,New England Cold Chain Hub,Healthy,5,35584.15
+202512,MA,New England Cold Chain Hub,Overstock,8,302747.15
+202512,MA,New England Cold Chain Hub,Stockout risk,5,28862.90
+202512,PA,Northeast Distribution Center,Healthy,5,47562.95
+202512,PA,Northeast Distribution Center,Overstock,9,112616.40
+202512,PA,Northeast Distribution Center,Stockout,1,0.00
+202512,PA,Northeast Distribution Center,Stockout risk,5,16324.05
+202512,TX,Southern Distribution Center,Healthy,3,28597.15
+202512,TX,Southern Distribution Center,Overstock,12,175361.80
+202512,TX,Southern Distribution Center,Stockout risk,5,14525.45
