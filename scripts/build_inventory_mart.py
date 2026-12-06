@@ -31,6 +31,33 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DWH_PATH = os.path.join(ROOT, "data", "warehouse.duckdb")
 
 
+
+class _Res:
+    """Rows already fetched, so no unfinished result is left on the DuckDB connection."""
+    def __init__(self, rows):
+        self.rows = rows
+    def fetchone(self):
+        return self.rows[0] if self.rows else None
+    def fetchall(self):
+        return self.rows
+
+
+class _Con:
+    """Wraps a DuckDB connection: every execute() is fully consumed before the next one.
+    Newer DuckDB versions raise ResourceInUseException if a statement's result is left unread."""
+    def __init__(self, con):
+        self._con = con
+    def execute(self, sql, params=None):
+        r = self._con.execute(sql, params) if params is not None else self._con.execute(sql)
+        try:
+            rows = r.fetchall()
+        except Exception:
+            rows = []
+        return _Res(rows)
+    def __getattr__(self, name):
+        return getattr(self._con, name)
+
+
 def table_exists(con, t):
     return con.execute("SELECT COUNT(*) FROM information_schema.tables WHERE table_name = ?", [t]).fetchone()[0] > 0
 
@@ -393,7 +420,7 @@ STEPS = [
 
 
 def main():
-    con = duckdb.connect(DWH_PATH)
+    con = _Con(duckdb.connect(DWH_PATH))
     engine = create_engine(DB_URL)
     con.execute("""CREATE TABLE IF NOT EXISTS etl_dwh_log
                    (step VARCHAR, run_ts TIMESTAMP, duration_sec DOUBLE, rows_added BIGINT,
