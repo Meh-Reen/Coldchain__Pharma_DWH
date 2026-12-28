@@ -6,3 +6,8 @@
 data/source/
 pharma_staging_backup.sql
 data/processed/
+phase3/code/data/
+phase3/code/landing/
+phase3/code/processed/
+phase3/code/warehouse.duckdb
+phase3/code/generator.offset
