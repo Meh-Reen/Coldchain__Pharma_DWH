@@ -12,7 +12,7 @@ Group: Mehreen Faisal, Areesha Zubair
 | Power BI file | bi/ (add the .pbix) |
 | Star schema | docs/phase3_star_schema.png |
 | Code | code/ (generator.py, pipeline.py, dags/traceability_dag.py) |
-| Demo video | PASTE LINK HERE |
+| Demo video | https://drive.google.com/file/d/1Vw121Zcy4KXlpsRGUxlExEnnnFTXLONR/view?usp=sharing |
 
 ## What it does
 generator.py replays the IoT file as a live stream (files dropped into landing/). The Airflow DAG sdi_traceability_pipeline runs every 5 minutes: load_and_validate (pipeline.py load: range validation against the medicine limits, hourly thermal exposure, lot traceability) then publish_to_postgres. Power BI reads PostgreSQL; Grafana reads monitor_batch.
