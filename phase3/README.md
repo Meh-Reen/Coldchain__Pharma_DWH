@@ -1,4 +1,4 @@
-# Phase 3: End-to-End Traceability & Cold Chain Performance
+﻿# Phase 3: End-to-End Traceability & Cold Chain Performance
 
 Course: Data Analytics & Warehousing (CSE 609), Dr Tariq Mahmood
 Group: Mehreen Faisal, Areesha Zubair
@@ -10,7 +10,6 @@ Group: Mehreen Faisal, Areesha Zubair
 | DWH Excel | excel/Phase.3.DWH.Excel.xlsx |
 | BI Excel | excel/Phase.3.BI.Excel.xlsx |
 | Power BI file | bi/ (add the .pbix) |
-| Star schema | docs/phase3_star_schema.png |
 | Code | code/ (generator.py, pipeline.py, dags/traceability_dag.py) |
 | Demo video | https://drive.google.com/file/d/1Vw121Zcy4KXlpsRGUxlExEnnnFTXLONR/view?usp=sharing |
 
